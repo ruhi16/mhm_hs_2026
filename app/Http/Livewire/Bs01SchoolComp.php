@@ -13,7 +13,9 @@ class Bs01SchoolComp extends Component
     public function render()
     {
         $this->schools = School::all();
-        return view('livewire.bs01-school-comp')->layout('livewire.lc-main-layout');
+        return view('livewire.bs01-school-comp')
+        // ->layout('livewire.lc-main-layout')
+        ;
     }
 
     public function create()

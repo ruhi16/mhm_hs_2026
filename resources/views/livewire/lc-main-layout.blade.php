@@ -123,6 +123,29 @@
                         </div>
                     @elseif($activeMenu === 'basic')
                         <p>Basic management section. Select a submenu option.</p>
+                        @if ($activeSubMenu === 'school')
+                            <p>Schools Management...</p>
+                            @livewire('bs01-school-comp')
+                        @elseif ($activeSubMenu === 'session')
+                            <p>Sessions Management...</p>
+                            @livewire('bs02-session-comp')
+                            
+                        @elseif ($activeSubMenu === 'category')
+                            <p>Categories Management...</p>
+                            @livewire('bs03-category-comp')
+                        @elseif ($activeSubMenu === 'myclass')
+                            <p>Classes Management...</p>
+                            @livewire('bs04-myclass-comp')
+                        @elseif ($activeSubMenu === 'semester')
+                            <p>Semesters Management...</p>
+                            @livewire('bs05-semester-comp')
+                        @elseif ($activeSubMenu === 'section')
+                            <p>Sections Management...</p>
+                            @livewire('bs06-section-comp')
+                        @elseif ($activeSubMenu === 'subject')
+                            <p>Subjects Management...</p>
+                            @livewire('bs07-subject-comp')
+                        @endif
                     @elseif($activeMenu === 'exam')
                         @if($activeSubMenu === 'examdashboard')
                             <p>Exam dashboard...</p>
@@ -148,12 +171,18 @@
                         @else
                             <p>Exam management section. Select a submenu option.</p>
                         @endif
-                    @elseif($activeMenu === 'schools')
+                    {{-- @elseif($activeMenu === 'schools')
                         <p>Schools management section. Select a submenu option.</p>
+                        @livewire('bs01-school-comp')
                     @elseif($activeMenu === 'sessions')
                         <p>Sessions management section. Select a submenu option.</p>
-                    @elseif($activeMenu === 'orders')
-                        <p>Order management section. View and process customer orders.</p>
+                        @livewire('bs02-session-comp') --}}
+                    @elseif($activeMenu === 'result')
+                        <p>Result management section. Select a submenu option.</p>
+                        @if($activeSubMenu === 'resultdashboard')
+                            <p>Result dashboard...</p>
+                            @livewire('ex31-marks-result-comp')
+                        @endif
                     @elseif($activeMenu === 'customers')
                         <p>Customer management section. View and edit customer information.</p>
                     @endif
